@@ -22,7 +22,9 @@
 
 ## 🚀 Demo
 
-> **🔗 Link:** _próximamente_
+> **🔗 Link:** [https://wod-board.vercel.app/](https://wod-board.vercel.app/)
+>
+> ⚠️ El primer login puede demorar ~50 segundos mientras Render levanta el servidor backend (plan gratuito).
 
 <details>
 <summary>Credenciales de prueba</summary>

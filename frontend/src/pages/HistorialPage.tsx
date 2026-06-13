@@ -91,7 +91,9 @@ export default function HistorialPage() {
   const hayFiltros = filtroAnio || filtroMes || filtroDia
 
   return (
-    <div className="max-w-2xl mx-auto p-6">
+    <div className="relative min-h-screen bg-cover bg-center bg-fixed" style={{ backgroundImage: "url('/bg-opcional-3.png')" }}>
+      <div className="absolute inset-0 bg-gray-900/80" />
+      <div className="relative max-w-2xl mx-auto p-6">
       <h1 className="text-2xl font-bold mb-6 text-gray-50">Mi Historial</h1>
 
       {/* Filtros */}
@@ -175,5 +177,6 @@ export default function HistorialPage() {
         </div>
       )}
     </div>
+  </div>
   )
 }
