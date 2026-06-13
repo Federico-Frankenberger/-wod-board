@@ -1,0 +1,37 @@
+# Backend - Maven
+backend/target/
+backend/*.log
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Frontend - Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Entorno local (nunca commitear valores reales)
+.env.local
+*.env.local
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignorar todo lo demás fuera de las carpetas y archivos permitidos
+*
+!frontend/
+!frontend/**
+!backend/
+!backend/**
+!docker-compose.yml
+!README.md
+!INFORME_TECNICO.md
+!.gitignore

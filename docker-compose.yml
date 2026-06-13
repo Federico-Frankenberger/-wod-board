@@ -1,0 +1,48 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: wodboard-postgres
+    environment:
+      POSTGRES_DB: wodboard
+      POSTGRES_USER: wodboard
+      POSTGRES_PASSWORD: wodboard
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U wodboard -d wodboard"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    container_name: wodboard-backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: jdbc:postgresql://postgres:5432/wodboard
+      DATABASE_USERNAME: wodboard
+      DATABASE_PASSWORD: wodboard
+      JWT_SECRET: clave-super-secreta-local-wodboard-123456789
+      FRONTEND_URL: http://localhost:5173
+      TZ: America/Argentina/Buenos_Aires
+      JAVA_TOOL_OPTIONS: -Duser.timezone=America/Argentina/Buenos_Aires
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8080
+    container_name: wodboard-frontend
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"
+
+volumes:
+  postgres_data:
