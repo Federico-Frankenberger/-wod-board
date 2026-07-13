@@ -14,8 +14,6 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_15-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-> Proyecto personal de portfolio
-
 </div>
 
 ---
@@ -35,12 +33,6 @@
 | Atleta | `ana@wodboard.com` | `atleta1234` |
 
 </details>
-
----
-
-## 👤 Autor
-
-- Federico Frankenberger
 
 ---
 
@@ -111,7 +103,7 @@
 
 ## 🤖 IA utilizada
 
-Desarrollado con **[SDD / JR Stack](https://github.com/JuanCruzRobledo/jr-stack)** — metodología de desarrollo ágil asistido por IA que estructura el trabajo en fases revisadas y aprobadas por el equipo — y **Claude Code CLI** (Anthropic) como motor de IA para diseño, arquitectura, codificación y debugging.
+Desarrollado con asistencia de **Claude Code** (Anthropic) para diseño de arquitectura, generación de código y debugging.
 
 ---
 
@@ -145,5 +137,11 @@ WOD_Board/
 │   ├── Dockerfile
 │   └── vercel.json
 ├── docker-compose.yml    # Entorno local completo
-└── INFORME_TECNICO.md    # Informe técnico del proyecto
+└── INFORME_TECNICO.md    # Documentación técnica
 ```
+
+---
+
+## 👤 Autor
+
+**Federico Frankenberger**
