@@ -14,7 +14,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_15-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-> Proyecto integrador — Gestión de Software 2026
+> Proyecto personal de portfolio
 
 </div>
 
@@ -38,12 +38,9 @@
 
 ---
 
-## 👥 Equipo
+## 👤 Autor
 
 - Federico Frankenberger
-- Guadalupe Maricchiolo
-- Miguel Barrera
-- Emilia Barros
 
 ---
 

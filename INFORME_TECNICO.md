@@ -2,9 +2,8 @@
 ## Desarrollo Ágil Asistido por Inteligencia Artificial
 
 **Proyecto:** WOD Board — Plataforma de gestión de entrenamientos para CrossFit  
-**Materia:** Gestión de Software  
 **Año:** 2026  
-**Integrantes:** Federico Frankenberger · Guadalupe Maricchiolo · Miguel Barrera · Emilia Barros
+**Autor:** Federico Frankenberger
 
 ---
 
@@ -56,7 +55,7 @@
 
 ## 2. Arsenal: herramientas de IA utilizadas
 
-Para el desarrollo del código y la arquitectura del sistema, el equipo utilizó **SDD (Software Design Driver)** de **JR Stack**, una metodología de desarrollo ágil asistido por IA creada por Juan Cruz Robledo y disponible en [github.com/JuanCruzRobledo/jr-stack](https://github.com/JuanCruzRobledo/jr-stack). SDD define un flujo estructurado de trabajo donde el equipo mantiene el control humano sobre cada decisión, usando la IA como ejecutor guiado y no como reemplazo del criterio técnico.
+Para el desarrollo del código y la arquitectura del sistema, se utilizó **SDD (Software Design Driver)** de **JR Stack**, una metodología de desarrollo ágil asistido por IA creada por Juan Cruz Robledo y disponible en [github.com/JuanCruzRobledo/jr-stack](https://github.com/JuanCruzRobledo/jr-stack). SDD define un flujo estructurado de trabajo donde el equipo mantiene el control humano sobre cada decisión, usando la IA como ejecutor guiado y no como reemplazo del criterio técnico.
 
 ### 2.1 Claude Code CLI (Anthropic)
 
@@ -215,7 +214,7 @@ En los momentos en que se intentó saltear este paso — implementar directament
 
 La IA cometió errores. En un momento sugirió guardar el JWT en una cookie `HttpOnly`, lo cual es correcto desde el punto de vista de seguridad, pero incompatible con la arquitectura CORS del proyecto sin un backend proxy intermedio. Fue necesario entender la restricción técnica para poder evaluar y rechazar la sugerencia.
 
-En otro caso, la IA propuso configurar refresh tokens con rotación automática cuando el alcance académico del proyecto no lo requería.
+En otro caso, la IA propuso configurar refresh tokens con rotación automática cuando el alcance del proyecto no lo requería.
 
 **Aprendizaje:** tratar las respuestas de la IA como propuestas de un colega experimentado, no como verdades absolutas. Revisar siempre el output antes de aplicarlo al codebase, especialmente en decisiones de seguridad y arquitectura.
 
@@ -236,9 +235,9 @@ Las sesiones donde se pidió explícitamente "revisá este archivo y decime qué
 
 ### 5.5 La IA tiende a proponer soluciones más complejas de lo necesario
 
-En varias ocasiones Claude propuso soluciones con más capas de las necesarias para el alcance del proyecto: sistemas de refresh tokens, caché en memoria, abstracciones de repositorio adicionales. Fue necesario aclarar explícitamente el contexto académico y las restricciones del plan gratuito de despliegue para que las propuestas fueran apropiadas.
+En varias ocasiones Claude propuso soluciones con más capas de las necesarias para el alcance del proyecto: sistemas de refresh tokens, caché en memoria, abstracciones de repositorio adicionales. Fue necesario aclarar explícitamente las restricciones del plan gratuito de despliegue para que las propuestas fueran apropiadas.
 
-**Aprendizaje:** incluir siempre en el prompt el scope del proyecto, las restricciones técnicas y el contexto de uso. Frases como "proyecto académico, plan gratuito, sin paginación, usuario único concurrente" reducen significativamente la complejidad de las propuestas.
+**Aprendizaje:** incluir siempre en el prompt el scope del proyecto, las restricciones técnicas y el contexto de uso. Frases como "plan gratuito, sin paginación, usuario único concurrente" reducen significativamente la complejidad de las propuestas.
 
 ### 5.6 Git como red de seguridad al trabajar con IA
 
@@ -262,13 +261,13 @@ Los prompts más efectivos fueron los que combinaban tres elementos: descripció
 
 ## 6. Reflexión final
 
-El desarrollo de WOD Board demostró que la IA es más efectiva como **multiplicador de productividad** que como sustituto del desarrollador. Las decisiones de arquitectura — JWT stateless, `204 No Content` para WOD ausente, cascada `ALL` con `orphanRemoval` en la relación Wod → WodCompletado, tolerancia de un día en la racha activa — requirieron comprensión técnica del equipo para ser evaluadas y aceptadas; la IA aceleró enormemente su documentación e implementación.
+El desarrollo de WOD Board demostró que la IA es más efectiva como **multiplicador de productividad** que como sustituto del desarrollador. Las decisiones de arquitectura — JWT stateless, `204 No Content` para WOD ausente, cascada `ALL` con `orphanRemoval` en la relación Wod → WodCompletado, tolerancia de un día en la racha activa — requirieron criterio técnico propio para ser evaluadas y aceptadas; la IA aceleró enormemente su documentación e implementación.
 
 La mayor transformación fue metodológica: pasar de "escribir código y documentar después" a "documentar con IA y escribir código sobre esa base". Esta inversión en la fase de diseño evitó retrabajo, mantuvo la consistencia entre todos los artefactos del proyecto y produjo una documentación técnica de calidad en una fracción del tiempo que habría llevado hacerlo manualmente.
 
-El resultado concreto: una aplicación web completa con autenticación por roles, lógica de negocio no trivial (rachas, rankings, estadísticas), despliegue en la nube con CI/CD automático y documentación técnica completa, construida por un equipo pequeño en el tiempo de un trabajo práctico académico.
+El resultado concreto: una aplicación web completa con autenticación por roles, lógica de negocio no trivial (rachas, rankings, estadísticas), despliegue en la nube con CI/CD automático y documentación técnica completa, construida individualmente como proyecto personal.
 
 ---
 
-*Informe técnico — WOD Board · Gestión de Software 2026*  
-*Federico Frankenberger · Guadalupe Maricchiolo · Miguel Barrera · Emilia Barros*
+*Informe técnico — WOD Board · 2026*  
+*Federico Frankenberger*
